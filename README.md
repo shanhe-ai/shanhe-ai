@@ -7,6 +7,10 @@
   <sub>Hi, I’m Shanhe. I build tools and share how I use AI in my creative work.</sub>
 </p>
 
+<p align="center">
+  <a href="https://shanhe.pro/"><strong>山禾资料库 · SHANHE LAB</strong></a>
+</p>
+
 <h2 align="center"><a href="https://github.com/shanhe-ai/DaDaCat">DaDaCat · 哒哒猫</a></h2>
 
 <p align="center">
