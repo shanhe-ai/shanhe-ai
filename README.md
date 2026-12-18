@@ -1,32 +1,20 @@
-<h3 align="center"><a href="https://shanhe.pro/">山禾资料库 · SHANHE LAB</a></h3>
-
 <p align="center">
   <a href="https://shanhe.pro/">
-    <img src="assets/shanhe-lab-preview.png" width="100%" alt="山禾资料库首页，展示可搜索的 AI 教程和资料封面">
+    <img src="assets/shanhe-lab-banner.jpg" width="100%" alt="进入山禾资料库，获取我视频里的全部配套资料，包括 AI 绘图、视频制作和游戏开发教程">
   </a>
 </p>
 
 <p align="center">
-  按创作主题整理我的 AI 实战教程，涵盖视频制作、AI 绘图、应用开发和效率工具。<br>
-  <sub>Hands-on AI tutorials for video, images, app development, and productivity.</sub>
+  你好，我是<strong>山禾</strong>，一名独立开发者。视频里的教程和素材，都整理在<a href="https://shanhe.pro/"><strong>山禾资料库</strong></a>。<br>
+  <sub>Hi, I’m Shanhe. I build tools and share my AI workflows. <a href="https://shanhe.pro/">Explore the video resources ↗</a></sub>
 </p>
 
 <p align="center">
-  <strong><a href="https://shanhe.pro/">浏览全部教程 ↗</a></strong><br>
-  <sub>点击网站上的教程封面，获取对应的教程和相关资料。</sub>
-</p>
-
-<p align="center">
-  你好，我是<strong>山禾</strong>，一名独立开发者。这里有我的作品和 AI 创作经验。<br>
-  <sub>Hi, I’m Shanhe. I build tools and share how I use AI in my creative work.</sub>
-</p>
-
-<p align="center">
-  <a href="https://space.bilibili.com/3494362365299578"><img src="assets/social-bilibili.svg" width="28" height="28" alt=""/> B 站</a>
-  &nbsp;&nbsp; <a href="https://www.xiaohongshu.com/user/profile/61fd5b82000000001000aa1d"><img src="assets/social-xiaohongshu.svg" width="28" height="28" alt=""/> 小红书</a>
-  &nbsp;&nbsp; <a href="https://v.douyin.com/tTtHyVk3DrA/"><img src="assets/social-douyin.svg" width="28" height="28" alt=""/> 抖音</a>
-  &nbsp;&nbsp; <a href="https://www.youtube.com/@zhinanshanhe"><img src="assets/social-youtube.svg" width="28" height="28" alt=""/> YouTube</a><br><br>
-  <img src="assets/social-wechat.svg" width="20" height="20" alt="微信"/> <sub>微信公众号「直男山禾」</sub>
+  <a href="https://space.bilibili.com/3494362365299578"><img src="assets/link-bilibili.svg" width="116" height="44" alt="B 站"></a>
+  <a href="https://www.xiaohongshu.com/user/profile/61fd5b82000000001000aa1d"><img src="assets/link-xiaohongshu.svg" width="116" height="44" alt="小红书"></a>
+  <a href="https://v.douyin.com/tTtHyVk3DrA/"><img src="assets/link-douyin.svg" width="116" height="44" alt="抖音"></a>
+  <a href="https://www.youtube.com/@zhinanshanhe"><img src="assets/link-youtube.svg" width="116" height="44" alt="YouTube"></a>
+  <img src="assets/link-wechat.svg" width="192" height="44" alt="微信公众号「直男山禾」">
 </p>
 
 <hr>
