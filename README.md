@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://shanhe.pro/">
-    <img src="assets/shanhe-lab-banner.jpg" width="100%" alt="进入山禾资料库，获取我视频里的全部配套资料，包括 AI 绘图、视频制作和游戏开发教程">
+    <img src="assets/shanhe-covers.webp" width="100%" alt="进入山禾资料库，获取《AI 做动画电影》《用 AI 做游戏》《用 AI 玩朋友》等视频的配套资料">
   </a>
 </p>
 
